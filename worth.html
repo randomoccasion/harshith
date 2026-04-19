@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Worth ❤️</title>
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: #fff0f5;
+      padding: 40px;
+    }
+
+    p {
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 20px;
+      font-size: 14px;
+      border: none;
+      border-radius: 10px;
+      background: hotpink;
+      color: white;
+      cursor: pointer;
+    }
+
+    .affirmation {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #ff1493;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>You matter 🥺💖</h1>
+
+<p>
+I don’t care how any random person perceives you.  
+To me, you are the kindest, most genuine, hardworking, and soft-hearted person. 🤍<br><br>
+
+You care deeply for people, and I’m so grateful that I get to see your soft, delicate, and raw side. 🫶<br><br>
+
+You are my cutest little bean. 🥺💗<br><br>
+
+Stay real and true to yourself, always.  
+I hope the day comes when you can see yourself the way I see you, and truly understand your worth. ✨<br><br>
+
+You deserve all the good things in this world. So much love, care, and yes… all the good food too hehe 😌🍜<br><br>
+
+No amount of words can ever fully describe what you are to me.<br><br>
+
+Please be gentle with yourself, love.  
+I believe in you. I’m proud of you for every step you take towards your life, big or small. ❤️
+</p>
+
+<button class="btn" onclick="showLove()">Keep tapping <3 </button>
+
+<div id="message" class="affirmation"></div>
+
+<button class="btn" onclick="location.href='index.html'">⬅ Back</button>
+
+<script>
+function showLove() {
+  const messages = [
+    "You are enough 💖",
+    "You matter more than you think 🥺",
+    "I’m so proud of you ❤️",
+    "You deserve love, always 🤍",
+    "You’re doing better than you think ✨",
+    "I believe in you 🫶",
+    "You are so loved 💗"
+  ];
+
+  const random = messages[Math.floor(Math.random() * messages.length)];
+  document.getElementById("message").innerText = random;
+}
+</script>
+<script>
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.innerHTML = "💖";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.top = "-10px";
+    heart.style.fontSize = Math.random() * 20 + 20 + "px";
+    heart.style.animation = "fall 3s linear";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 3000);
+  }
+
+  setInterval(createHeart, 200);
+
+  const style = document.createElement('style');
+  style.innerHTML = `
+    @keyframes fall {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+  `;
+  document.head.appendChild(style);
+</script>
+
+</body>
+</html>

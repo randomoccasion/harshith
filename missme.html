@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Miss Me ❤️</title>
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: #fff0f5;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 12px 20px;
+      font-size: 14px;
+      border: none;
+      border-radius: 10px;
+      background: hotpink;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>I miss you 🥺❤️</h1>
+
+<p>
+No amount of distance can change the amount of love I hold for you in my heart.<br><br>
+
+Always remember that I’m just a call/text away, even if it is at 3am.<br><br>
+
+You’re my everything, love.<br><br>
+
+Please hang on a little tight for a few more years till we can make it :( <br><br>
+
+I miss you more ❤️
+</p>
+<script>
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.innerHTML = "💖";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.top = "-10px";
+    heart.style.fontSize = Math.random() * 20 + 20 + "px";
+    heart.style.animation = "fall 3s linear";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 3000);
+  }
+
+  setInterval(createHeart, 200);
+
+  const style = document.createElement('style');
+  style.innerHTML = `
+    @keyframes fall {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+  `;
+  document.head.appendChild(style);
+</script>
+
+<button class="btn" onclick="location.href='index.html'">⬅ Back</button>
+
+</body>
+</html>
